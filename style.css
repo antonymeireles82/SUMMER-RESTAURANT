@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1f1d1d 0%, #2d251e 100%);
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    max-width: 700px;   
+    margin-top: 25px;
+}
+
+header h1, h1 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 5rem;
+    color: #ff8c00;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+    text-shadow: 2px 5px 6px rgba(0, 0, 0, 0.6);
+}
+
+.descricao {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #e0e0e0;
+    font-weight: 300;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #ff8c00, transparent);
+    width: 100%;
+    margin: 25px 0;
+}
+
+.container-pratos {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 900px;
+    width: 100%;
+}
+
+.card-prato {
+    display: flex;
+    background-color: #262322;
+    border-radius: 25px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 140, 0, 0.2);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-prato:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(255, 140, 0, 0.3);
+}
+
+.capa {
+    width: 180px;   
+    height: 100%;
+    object-fit: cover;
+    border-radius: 25px 0 0 25px;
+}
+
+.info-prato {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+}
+
+.info-prato h2 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 2.3rem;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+.categoria {
+    display: inline-block;
+    background-color: rgba(255, 140, 0, 0.15);
+    color: #ff9f1c;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    width: fit-content;
+    margin-bottom: 12px;
+}
+
+.descricao-prato {
+    font-size: 0.9rem;
+    color: #cccccc;
+    line-height: 1.5;
+    font-weight: 300;
+    margin-bottom: 18px;
+}
+
+.meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.preco {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+    color: #00f5d4;
+}
+
+.link-receita {
+    text-decoration: none;
+    color: #ffffff;
+    background: linear-gradient(45deg, #ff8c00, #ff0055);
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(255, 140, 0, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.link-receita:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(255, 140, 0, 0.5);
+}
+
+@media (max-width: 600px) {
+    .card-prato {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .capa {
+        width: 100%;
+        height: 220px;
+        border-radius: 25px 25px 0 0;
+    }
+
+    header h1, h1 {
+        font-size: 3.8rem;
+    }
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 140, 0, 0.3);
+    font-size: 0.8rem;
+    color: #a0a0a0;
+}
+
+footer p {
+    margin-bottom: 6px;
+}
+
+.subtexto-rodape {
+    font-size: 0.75rem;
+    color: #ffffff;
+    font-weight: 300;
+}
